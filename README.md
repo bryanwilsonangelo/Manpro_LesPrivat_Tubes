@@ -54,8 +54,8 @@ Proyek memakai Agile dengan kerangka Scrum. Pekerjaan dibagi menjadi satu tahap 
 | 1 | Product backlog dan ERD | 2.1, 2.2 | 2 hari | Selesai |
 | 2 | Normalisasi dan pemecahan backlog | 3.1, 3.2 | 2 hari | Selesai |
 | 3 | UI dan back-end bagian 1 | 4.1 sampai 4.3 | 4 hari | Selesai |
-| 4 | UI, back-end bagian 2, dan database | 5.1 sampai 5.4 | 4 hari | Dikerjakan |
-| 5 | Testing dan peluncuran | 6.1 sampai 6.4 | 3 hari | Direncanakan |
+| 4 | UI, back-end bagian 2, dan database | 5.1 sampai 5.4 | 4 hari | Selesai |
+| 5 | Testing dan peluncuran | 6.1 sampai 6.4 | 3 hari | Dikerjakan |
 
 Rincian tiap paket kerja (deskripsi, SDM, alat, prasyarat) ada di dokumen perencanaan proyek.
 
